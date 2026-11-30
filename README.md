@@ -49,4 +49,4 @@ Open **Theme A experiments** and choose **Analyze current uploaded image**. All 
 
 ## Credits
 
-Developed by **Dhanush Naidu** and **Keerthan Reddy**, Amrita Vishwa Vidyapeetham, for 22MAT220 Mathematics for Computing III.
+Developed by **R.Dhanush Naidu - BL.SC.U4AIE25241** and **Keerthan Reddy - BL.SC.U4AIE25208**, Amrita Vishwa Vidyapeetham, for 22MAT220 Mathematics for Computing III.
