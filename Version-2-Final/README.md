@@ -1,6 +1,6 @@
 # Version 2 · Final · SVM-OptiCompress
 
-**R.Dhanush Naidu · C.Keerthan Reddy · Amrita Vishwa Vidyapeetham · 22MAT220**  
+**Dhanush Naidu · Keerthan Reddy · Amrita Vishwa Vidyapeetham · 22MAT220**  
 Mathematics for Computing III · End-semester project
 
 ## 1. Project overview
