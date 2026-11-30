@@ -1,6 +1,6 @@
 # Version 2 · Final · SVM-OptiCompress
 
-**Dhanush Naidu · Keerthan Reddy · Amrita Vishwa Vidyapeetham · 22MAT220**  
+**R.Dhanush Naidu · C.Keerthan Reddy · Amrita Vishwa Vidyapeetham · 22MAT220**  
 Mathematics for Computing III · End-semester project
 
 ## 1. Project overview
@@ -236,6 +236,6 @@ Other useful commands:
 
 ## 12. Credits
 
-Developed by **Dhanush Naidu** and **Keerthan Reddy**, Amrita Vishwa Vidyapeetham, for 22MAT220 Mathematics for Computing III.
+Developed by **Dhanush Naidu - BL.SC.U4AIE25241** and **Keerthan Reddy - BL.SC.U4AIE25208**, Amrita Vishwa Vidyapeetham, for 22MAT220 Mathematics for Computing III.
 
 Repository overview: [../README.md](../README.md) · Historical baseline: [../Version-1/README.md](../Version-1/README.md)
